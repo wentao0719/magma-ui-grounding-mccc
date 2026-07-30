@@ -1,0 +1,7 @@
+# PyTorch 2.3.1 and torchvision 0.18.1 are provided by the Genkai module.
+git+https://github.com/jwyang/transformers.git@dev/jwyang-v4.48.2
+bitsandbytes==0.44.1
+accelerate==0.34.2
+Pillow
+open_clip_torch
+sentencepiece

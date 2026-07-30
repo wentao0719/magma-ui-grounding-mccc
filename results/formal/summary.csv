@@ -1,0 +1,4 @@
+condition,n,mark_accuracy,coordinate_accuracy,baseline_accuracy,improved_accuracy,conflicts,corrected,mean_inference_seconds
+control,8,1.0,1.0,1.0,1.0,0,0,1.7637500000000002
+blur,8,0.25,1.0,0.625,1.0,3,3,1.6402500000000002
+semantic,8,0.5,0.625,0.625,0.625,0,0,1.6912500000000001

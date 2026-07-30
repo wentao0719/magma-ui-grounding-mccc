@@ -1,0 +1,35 @@
+[
+  {
+    "condition": "control",
+    "n": 8,
+    "mark_accuracy": 1.0,
+    "coordinate_accuracy": 1.0,
+    "baseline_accuracy": 1.0,
+    "improved_accuracy": 1.0,
+    "conflicts": 0,
+    "corrected": 0,
+    "mean_inference_seconds": 1.7637500000000002
+  },
+  {
+    "condition": "blur",
+    "n": 8,
+    "mark_accuracy": 0.25,
+    "coordinate_accuracy": 1.0,
+    "baseline_accuracy": 0.625,
+    "improved_accuracy": 1.0,
+    "conflicts": 3,
+    "corrected": 3,
+    "mean_inference_seconds": 1.6402500000000002
+  },
+  {
+    "condition": "semantic",
+    "n": 8,
+    "mark_accuracy": 0.5,
+    "coordinate_accuracy": 0.625,
+    "baseline_accuracy": 0.625,
+    "improved_accuracy": 0.625,
+    "conflicts": 0,
+    "corrected": 0,
+    "mean_inference_seconds": 1.6912500000000001
+  }
+]

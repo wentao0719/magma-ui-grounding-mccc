@@ -1,0 +1,25 @@
+case,condition,blur_radius,target_mark,response,inference_seconds,predicted_mark,coordinate_x,coordinate_y,coordinate_mark,mark_coordinate_conflict,baseline_selection,improved_selection,mark_correct,coordinate_correct,baseline_success,improved_success,corrected_by_mccc
+control_00,control,0,1,"Coordinate: (0.41, 0.44). Mark: 1",2.09,1,0.41,0.44,1,False,1,1,True,True,True,True,False
+control_01,control,0,3,"Coordinate: (0.79, 0.43). Mark: 3",1.717,3,0.79,0.43,3,False,3,3,True,True,True,True,False
+control_02,control,0,5,"Coordinate: (0.40, 0.52). Mark: 5",1.717,5,0.4,0.52,5,False,5,5,True,True,True,True,False
+control_03,control,0,7,"Coordinate: (0.79, 0.52). Mark: 7",1.718,7,0.79,0.52,7,False,7,7,True,True,True,True,False
+control_04,control,0,9,"Coordinate: (0.41, 0.61). Mark: 9",1.717,9,0.41,0.61,9,False,9,9,True,True,True,True,False
+control_05,control,0,11,"Coordinate: (0.80, 0.61). Mark: 11",1.717,11,0.8,0.61,11,False,11,11,True,True,True,True,False
+control_06,control,0,13,"Coordinate: (0.41, 0.69). Mark: 13",1.717,13,0.41,0.69,13,False,13,13,True,True,True,True,False
+control_07,control,0,15,"Coordinate: (0.80, 0.69). Mark: 15",1.717,15,0.8,0.69,15,False,15,15,True,True,True,True,False
+blur_00,blur,2,0,"Coordinate: (0.20, 0.43). Mark: 0",1.717,0,0.2,0.43,0,False,0,0,True,True,True,True,False
+blur_01,blur,3,2,"Coordinate: (0.60, 0.43). Mark: 1",1.717,1,0.6,0.43,2,True,1,2,False,True,False,True,True
+blur_02,blur,2,4,"Coordinate: (0.20, 0.52). Mark: 4",1.717,4,0.2,0.52,4,False,4,4,True,True,True,True,False
+blur_03,blur,3,6,"Coordinate: (0.60, 0.52)",1.512,,0.6,0.52,6,False,6,6,False,True,True,True,False
+blur_04,blur,2,8,"Coordinate: (0.20, 0.60). Mark: 4",1.717,4,0.2,0.6,8,True,4,8,False,True,False,True,True
+blur_05,blur,3,10,"Coordinate: (0.60, 0.60). Mark: 4",1.717,4,0.6,0.6,10,True,4,10,False,True,False,True,True
+blur_06,blur,2,12,"Coordinate: (0.20, 0.69)",1.512,,0.2,0.69,12,False,12,12,False,True,True,True,False
+blur_07,blur,3,14,"Coordinate: (0.60, 0.69)",1.513,,0.6,0.69,14,False,14,14,False,True,True,True,False
+semantic_00,semantic,0,2,"Coordinate: (0.50, 0.31). Mark: 2",1.717,2,0.5,0.31,2,False,2,2,True,True,True,True,False
+semantic_01,semantic,0,5,"Coordinate: (0.16, 0.41). Mark: 5",1.717,5,0.16,0.41,5,False,5,5,True,True,True,True,False
+semantic_02,semantic,0,8,"Coordinate: (0.68, 0.41). Mark: 8",1.716,8,0.68,0.41,8,False,8,8,True,True,True,True,False
+semantic_03,semantic,0,11,"Coordinate: (0.33, 0.31). Mark: 1",1.717,1,0.33,0.31,1,False,1,1,False,False,False,False,False
+semantic_04,semantic,0,14,"Coordinate: (0.34, 0.31). Mark: 1",1.716,1,0.34,0.31,1,False,1,1,False,False,False,False,False
+semantic_05,semantic,0,17,"Coordinate: (0.34, 0.31). Mark: 1",1.717,1,0.34,0.31,1,False,1,1,False,False,False,False,False
+semantic_06,semantic,0,20,"Coordinate: (0.17, 0.72). Mark: 20",1.717,20,0.17,0.72,20,False,20,20,True,True,True,True,False
+semantic_07,semantic,0,25,"Coordinate: (0.16, 0.81)",1.513,,0.16,0.81,25,False,25,25,False,True,True,True,False

@@ -1,0 +1,5346 @@
+[
+  {
+    "name": "control_00",
+    "image": "data/formal/control_00.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 1,
+    "target_bbox": [
+      336,
+      315,
+      486,
+      349
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Settings",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Upload",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Help",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "control",
+    "blur_radius": 0
+  },
+  {
+    "name": "control_01",
+    "image": "data/formal/control_01.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 3,
+    "target_bbox": [
+      740,
+      315,
+      890,
+      349
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Submit",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Help",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "control",
+    "blur_radius": 0
+  },
+  {
+    "name": "control_02",
+    "image": "data/formal/control_02.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 5,
+    "target_bbox": [
+      336,
+      383,
+      486,
+      417
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Submit",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "control",
+    "blur_radius": 0
+  },
+  {
+    "name": "control_03",
+    "image": "data/formal/control_03.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 7,
+    "target_bbox": [
+      740,
+      383,
+      890,
+      417
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Submit",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "control",
+    "blur_radius": 0
+  },
+  {
+    "name": "control_04",
+    "image": "data/formal/control_04.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 9,
+    "target_bbox": [
+      336,
+      451,
+      486,
+      485
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Submit",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "control",
+    "blur_radius": 0
+  },
+  {
+    "name": "control_05",
+    "image": "data/formal/control_05.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 11,
+    "target_bbox": [
+      740,
+      451,
+      890,
+      485
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Share",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Finish",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Submit",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "control",
+    "blur_radius": 0
+  },
+  {
+    "name": "control_06",
+    "image": "data/formal/control_06.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 13,
+    "target_bbox": [
+      336,
+      519,
+      486,
+      553
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Share",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Finish",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Download",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Open",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Submit",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "control",
+    "blur_radius": 0
+  },
+  {
+    "name": "control_07",
+    "image": "data/formal/control_07.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 15,
+    "target_bbox": [
+      740,
+      519,
+      890,
+      553
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Share",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Finish",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Download",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Open",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Close",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Edit",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Submit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "control",
+    "blur_radius": 0
+  },
+  {
+    "name": "blur_00",
+    "image": "data/formal/blur_00.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 0,
+    "target_bbox": [
+      134,
+      315,
+      284,
+      349
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Submit",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Search",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Settings",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Upload",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Help",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "blur",
+    "blur_radius": 2
+  },
+  {
+    "name": "blur_01",
+    "image": "data/formal/blur_01.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 2,
+    "target_bbox": [
+      538,
+      315,
+      688,
+      349
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Submit",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Upload",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Help",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "blur",
+    "blur_radius": 3
+  },
+  {
+    "name": "blur_02",
+    "image": "data/formal/blur_02.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 4,
+    "target_bbox": [
+      134,
+      383,
+      284,
+      417
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Submit",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Help",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "blur",
+    "blur_radius": 2
+  },
+  {
+    "name": "blur_03",
+    "image": "data/formal/blur_03.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 6,
+    "target_bbox": [
+      538,
+      383,
+      688,
+      417
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Submit",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "blur",
+    "blur_radius": 3
+  },
+  {
+    "name": "blur_04",
+    "image": "data/formal/blur_04.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 8,
+    "target_bbox": [
+      134,
+      451,
+      284,
+      485
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Submit",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "blur",
+    "blur_radius": 2
+  },
+  {
+    "name": "blur_05",
+    "image": "data/formal/blur_05.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 10,
+    "target_bbox": [
+      538,
+      451,
+      688,
+      485
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Share",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Submit",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "blur",
+    "blur_radius": 3
+  },
+  {
+    "name": "blur_06",
+    "image": "data/formal/blur_06.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 12,
+    "target_bbox": [
+      134,
+      519,
+      284,
+      553
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Share",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Finish",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Download",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Submit",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "blur",
+    "blur_radius": 2
+  },
+  {
+    "name": "blur_07",
+    "image": "data/formal/blur_07.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 14,
+    "target_bbox": [
+      538,
+      519,
+      688,
+      553
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Share",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Finish",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Download",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Open",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Close",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Submit",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "blur",
+    "blur_radius": 3
+  },
+  {
+    "name": "semantic_00",
+    "image": "data/formal/semantic_00.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 2,
+    "target_bbox": [
+      437,
+      215,
+      587,
+      263
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Open",
+        "bbox": [
+          89,
+          215,
+          239,
+          263
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit Form",
+        "bbox": [
+          263,
+          215,
+          413,
+          263
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Submit",
+        "bbox": [
+          437,
+          215,
+          587,
+          263
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Save",
+        "bbox": [
+          611,
+          215,
+          761,
+          263
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Send",
+        "bbox": [
+          785,
+          215,
+          935,
+          263
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Cancel",
+        "bbox": [
+          89,
+          293,
+          239,
+          341
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Upload",
+        "bbox": [
+          263,
+          293,
+          413,
+          341
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Continue",
+        "bbox": [
+          437,
+          293,
+          587,
+          341
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Confirm",
+        "bbox": [
+          611,
+          293,
+          761,
+          341
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Resubmit",
+        "bbox": [
+          785,
+          293,
+          935,
+          341
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Settings",
+        "bbox": [
+          89,
+          371,
+          239,
+          419
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Search",
+        "bbox": [
+          263,
+          371,
+          413,
+          419
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Submit Now",
+        "bbox": [
+          437,
+          371,
+          587,
+          419
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Delete",
+        "bbox": [
+          611,
+          371,
+          761,
+          419
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Share",
+        "bbox": [
+          785,
+          371,
+          935,
+          419
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Refresh",
+        "bbox": [
+          89,
+          449,
+          239,
+          497
+        ]
+      },
+      {
+        "mark_id": 16,
+        "label": "Sign In",
+        "bbox": [
+          263,
+          449,
+          413,
+          497
+        ]
+      },
+      {
+        "mark_id": 17,
+        "label": "Apply",
+        "bbox": [
+          437,
+          449,
+          587,
+          497
+        ]
+      },
+      {
+        "mark_id": 18,
+        "label": "Help",
+        "bbox": [
+          611,
+          449,
+          761,
+          497
+        ]
+      },
+      {
+        "mark_id": 19,
+        "label": "Close",
+        "bbox": [
+          785,
+          449,
+          935,
+          497
+        ]
+      },
+      {
+        "mark_id": 20,
+        "label": "Download",
+        "bbox": [
+          89,
+          527,
+          239,
+          575
+        ]
+      },
+      {
+        "mark_id": 21,
+        "label": "Preview",
+        "bbox": [
+          263,
+          527,
+          413,
+          575
+        ]
+      },
+      {
+        "mark_id": 22,
+        "label": "Back",
+        "bbox": [
+          437,
+          527,
+          587,
+          575
+        ]
+      },
+      {
+        "mark_id": 23,
+        "label": "Next",
+        "bbox": [
+          611,
+          527,
+          761,
+          575
+        ]
+      },
+      {
+        "mark_id": 24,
+        "label": "Accept",
+        "bbox": [
+          785,
+          527,
+          935,
+          575
+        ]
+      },
+      {
+        "mark_id": 25,
+        "label": "Reject",
+        "bbox": [
+          89,
+          605,
+          239,
+          653
+        ]
+      },
+      {
+        "mark_id": 26,
+        "label": "Edit",
+        "bbox": [
+          263,
+          605,
+          413,
+          653
+        ]
+      },
+      {
+        "mark_id": 27,
+        "label": "Copy",
+        "bbox": [
+          437,
+          605,
+          587,
+          653
+        ]
+      },
+      {
+        "mark_id": 28,
+        "label": "Archive",
+        "bbox": [
+          611,
+          605,
+          761,
+          653
+        ]
+      },
+      {
+        "mark_id": 29,
+        "label": "Finish",
+        "bbox": [
+          785,
+          605,
+          935,
+          653
+        ]
+      }
+    ],
+    "condition": "semantic",
+    "blur_radius": 0
+  },
+  {
+    "name": "semantic_01",
+    "image": "data/formal/semantic_01.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 5,
+    "target_bbox": [
+      89,
+      293,
+      239,
+      341
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Open",
+        "bbox": [
+          89,
+          215,
+          239,
+          263
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit Form",
+        "bbox": [
+          263,
+          215,
+          413,
+          263
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Save",
+        "bbox": [
+          437,
+          215,
+          587,
+          263
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Send",
+        "bbox": [
+          611,
+          215,
+          761,
+          263
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          785,
+          215,
+          935,
+          263
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Submit",
+        "bbox": [
+          89,
+          293,
+          239,
+          341
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Upload",
+        "bbox": [
+          263,
+          293,
+          413,
+          341
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Continue",
+        "bbox": [
+          437,
+          293,
+          587,
+          341
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Confirm",
+        "bbox": [
+          611,
+          293,
+          761,
+          341
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Resubmit",
+        "bbox": [
+          785,
+          293,
+          935,
+          341
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Settings",
+        "bbox": [
+          89,
+          371,
+          239,
+          419
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Search",
+        "bbox": [
+          263,
+          371,
+          413,
+          419
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Submit Now",
+        "bbox": [
+          437,
+          371,
+          587,
+          419
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Delete",
+        "bbox": [
+          611,
+          371,
+          761,
+          419
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Share",
+        "bbox": [
+          785,
+          371,
+          935,
+          419
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Refresh",
+        "bbox": [
+          89,
+          449,
+          239,
+          497
+        ]
+      },
+      {
+        "mark_id": 16,
+        "label": "Sign In",
+        "bbox": [
+          263,
+          449,
+          413,
+          497
+        ]
+      },
+      {
+        "mark_id": 17,
+        "label": "Apply",
+        "bbox": [
+          437,
+          449,
+          587,
+          497
+        ]
+      },
+      {
+        "mark_id": 18,
+        "label": "Help",
+        "bbox": [
+          611,
+          449,
+          761,
+          497
+        ]
+      },
+      {
+        "mark_id": 19,
+        "label": "Close",
+        "bbox": [
+          785,
+          449,
+          935,
+          497
+        ]
+      },
+      {
+        "mark_id": 20,
+        "label": "Download",
+        "bbox": [
+          89,
+          527,
+          239,
+          575
+        ]
+      },
+      {
+        "mark_id": 21,
+        "label": "Preview",
+        "bbox": [
+          263,
+          527,
+          413,
+          575
+        ]
+      },
+      {
+        "mark_id": 22,
+        "label": "Back",
+        "bbox": [
+          437,
+          527,
+          587,
+          575
+        ]
+      },
+      {
+        "mark_id": 23,
+        "label": "Next",
+        "bbox": [
+          611,
+          527,
+          761,
+          575
+        ]
+      },
+      {
+        "mark_id": 24,
+        "label": "Accept",
+        "bbox": [
+          785,
+          527,
+          935,
+          575
+        ]
+      },
+      {
+        "mark_id": 25,
+        "label": "Reject",
+        "bbox": [
+          89,
+          605,
+          239,
+          653
+        ]
+      },
+      {
+        "mark_id": 26,
+        "label": "Edit",
+        "bbox": [
+          263,
+          605,
+          413,
+          653
+        ]
+      },
+      {
+        "mark_id": 27,
+        "label": "Copy",
+        "bbox": [
+          437,
+          605,
+          587,
+          653
+        ]
+      },
+      {
+        "mark_id": 28,
+        "label": "Archive",
+        "bbox": [
+          611,
+          605,
+          761,
+          653
+        ]
+      },
+      {
+        "mark_id": 29,
+        "label": "Finish",
+        "bbox": [
+          785,
+          605,
+          935,
+          653
+        ]
+      }
+    ],
+    "condition": "semantic",
+    "blur_radius": 0
+  },
+  {
+    "name": "semantic_02",
+    "image": "data/formal/semantic_02.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 8,
+    "target_bbox": [
+      611,
+      293,
+      761,
+      341
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Open",
+        "bbox": [
+          89,
+          215,
+          239,
+          263
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit Form",
+        "bbox": [
+          263,
+          215,
+          413,
+          263
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Save",
+        "bbox": [
+          437,
+          215,
+          587,
+          263
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Send",
+        "bbox": [
+          611,
+          215,
+          761,
+          263
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          785,
+          215,
+          935,
+          263
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Upload",
+        "bbox": [
+          89,
+          293,
+          239,
+          341
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          263,
+          293,
+          413,
+          341
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Confirm",
+        "bbox": [
+          437,
+          293,
+          587,
+          341
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Submit",
+        "bbox": [
+          611,
+          293,
+          761,
+          341
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Resubmit",
+        "bbox": [
+          785,
+          293,
+          935,
+          341
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Settings",
+        "bbox": [
+          89,
+          371,
+          239,
+          419
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Search",
+        "bbox": [
+          263,
+          371,
+          413,
+          419
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Submit Now",
+        "bbox": [
+          437,
+          371,
+          587,
+          419
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Delete",
+        "bbox": [
+          611,
+          371,
+          761,
+          419
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Share",
+        "bbox": [
+          785,
+          371,
+          935,
+          419
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Refresh",
+        "bbox": [
+          89,
+          449,
+          239,
+          497
+        ]
+      },
+      {
+        "mark_id": 16,
+        "label": "Sign In",
+        "bbox": [
+          263,
+          449,
+          413,
+          497
+        ]
+      },
+      {
+        "mark_id": 17,
+        "label": "Apply",
+        "bbox": [
+          437,
+          449,
+          587,
+          497
+        ]
+      },
+      {
+        "mark_id": 18,
+        "label": "Help",
+        "bbox": [
+          611,
+          449,
+          761,
+          497
+        ]
+      },
+      {
+        "mark_id": 19,
+        "label": "Close",
+        "bbox": [
+          785,
+          449,
+          935,
+          497
+        ]
+      },
+      {
+        "mark_id": 20,
+        "label": "Download",
+        "bbox": [
+          89,
+          527,
+          239,
+          575
+        ]
+      },
+      {
+        "mark_id": 21,
+        "label": "Preview",
+        "bbox": [
+          263,
+          527,
+          413,
+          575
+        ]
+      },
+      {
+        "mark_id": 22,
+        "label": "Back",
+        "bbox": [
+          437,
+          527,
+          587,
+          575
+        ]
+      },
+      {
+        "mark_id": 23,
+        "label": "Next",
+        "bbox": [
+          611,
+          527,
+          761,
+          575
+        ]
+      },
+      {
+        "mark_id": 24,
+        "label": "Accept",
+        "bbox": [
+          785,
+          527,
+          935,
+          575
+        ]
+      },
+      {
+        "mark_id": 25,
+        "label": "Reject",
+        "bbox": [
+          89,
+          605,
+          239,
+          653
+        ]
+      },
+      {
+        "mark_id": 26,
+        "label": "Edit",
+        "bbox": [
+          263,
+          605,
+          413,
+          653
+        ]
+      },
+      {
+        "mark_id": 27,
+        "label": "Copy",
+        "bbox": [
+          437,
+          605,
+          587,
+          653
+        ]
+      },
+      {
+        "mark_id": 28,
+        "label": "Archive",
+        "bbox": [
+          611,
+          605,
+          761,
+          653
+        ]
+      },
+      {
+        "mark_id": 29,
+        "label": "Finish",
+        "bbox": [
+          785,
+          605,
+          935,
+          653
+        ]
+      }
+    ],
+    "condition": "semantic",
+    "blur_radius": 0
+  },
+  {
+    "name": "semantic_03",
+    "image": "data/formal/semantic_03.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 11,
+    "target_bbox": [
+      263,
+      371,
+      413,
+      419
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Open",
+        "bbox": [
+          89,
+          215,
+          239,
+          263
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit Form",
+        "bbox": [
+          263,
+          215,
+          413,
+          263
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Save",
+        "bbox": [
+          437,
+          215,
+          587,
+          263
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Send",
+        "bbox": [
+          611,
+          215,
+          761,
+          263
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          785,
+          215,
+          935,
+          263
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Upload",
+        "bbox": [
+          89,
+          293,
+          239,
+          341
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          263,
+          293,
+          413,
+          341
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Confirm",
+        "bbox": [
+          437,
+          293,
+          587,
+          341
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Resubmit",
+        "bbox": [
+          611,
+          293,
+          761,
+          341
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Settings",
+        "bbox": [
+          785,
+          293,
+          935,
+          341
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Search",
+        "bbox": [
+          89,
+          371,
+          239,
+          419
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Submit",
+        "bbox": [
+          263,
+          371,
+          413,
+          419
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Submit Now",
+        "bbox": [
+          437,
+          371,
+          587,
+          419
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Delete",
+        "bbox": [
+          611,
+          371,
+          761,
+          419
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Share",
+        "bbox": [
+          785,
+          371,
+          935,
+          419
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Refresh",
+        "bbox": [
+          89,
+          449,
+          239,
+          497
+        ]
+      },
+      {
+        "mark_id": 16,
+        "label": "Sign In",
+        "bbox": [
+          263,
+          449,
+          413,
+          497
+        ]
+      },
+      {
+        "mark_id": 17,
+        "label": "Apply",
+        "bbox": [
+          437,
+          449,
+          587,
+          497
+        ]
+      },
+      {
+        "mark_id": 18,
+        "label": "Help",
+        "bbox": [
+          611,
+          449,
+          761,
+          497
+        ]
+      },
+      {
+        "mark_id": 19,
+        "label": "Close",
+        "bbox": [
+          785,
+          449,
+          935,
+          497
+        ]
+      },
+      {
+        "mark_id": 20,
+        "label": "Download",
+        "bbox": [
+          89,
+          527,
+          239,
+          575
+        ]
+      },
+      {
+        "mark_id": 21,
+        "label": "Preview",
+        "bbox": [
+          263,
+          527,
+          413,
+          575
+        ]
+      },
+      {
+        "mark_id": 22,
+        "label": "Back",
+        "bbox": [
+          437,
+          527,
+          587,
+          575
+        ]
+      },
+      {
+        "mark_id": 23,
+        "label": "Next",
+        "bbox": [
+          611,
+          527,
+          761,
+          575
+        ]
+      },
+      {
+        "mark_id": 24,
+        "label": "Accept",
+        "bbox": [
+          785,
+          527,
+          935,
+          575
+        ]
+      },
+      {
+        "mark_id": 25,
+        "label": "Reject",
+        "bbox": [
+          89,
+          605,
+          239,
+          653
+        ]
+      },
+      {
+        "mark_id": 26,
+        "label": "Edit",
+        "bbox": [
+          263,
+          605,
+          413,
+          653
+        ]
+      },
+      {
+        "mark_id": 27,
+        "label": "Copy",
+        "bbox": [
+          437,
+          605,
+          587,
+          653
+        ]
+      },
+      {
+        "mark_id": 28,
+        "label": "Archive",
+        "bbox": [
+          611,
+          605,
+          761,
+          653
+        ]
+      },
+      {
+        "mark_id": 29,
+        "label": "Finish",
+        "bbox": [
+          785,
+          605,
+          935,
+          653
+        ]
+      }
+    ],
+    "condition": "semantic",
+    "blur_radius": 0
+  },
+  {
+    "name": "semantic_04",
+    "image": "data/formal/semantic_04.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 14,
+    "target_bbox": [
+      785,
+      371,
+      935,
+      419
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Open",
+        "bbox": [
+          89,
+          215,
+          239,
+          263
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit Form",
+        "bbox": [
+          263,
+          215,
+          413,
+          263
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Save",
+        "bbox": [
+          437,
+          215,
+          587,
+          263
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Send",
+        "bbox": [
+          611,
+          215,
+          761,
+          263
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          785,
+          215,
+          935,
+          263
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Upload",
+        "bbox": [
+          89,
+          293,
+          239,
+          341
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          263,
+          293,
+          413,
+          341
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Confirm",
+        "bbox": [
+          437,
+          293,
+          587,
+          341
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Resubmit",
+        "bbox": [
+          611,
+          293,
+          761,
+          341
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Settings",
+        "bbox": [
+          785,
+          293,
+          935,
+          341
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Search",
+        "bbox": [
+          89,
+          371,
+          239,
+          419
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Submit Now",
+        "bbox": [
+          263,
+          371,
+          413,
+          419
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Delete",
+        "bbox": [
+          437,
+          371,
+          587,
+          419
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Share",
+        "bbox": [
+          611,
+          371,
+          761,
+          419
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Submit",
+        "bbox": [
+          785,
+          371,
+          935,
+          419
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Refresh",
+        "bbox": [
+          89,
+          449,
+          239,
+          497
+        ]
+      },
+      {
+        "mark_id": 16,
+        "label": "Sign In",
+        "bbox": [
+          263,
+          449,
+          413,
+          497
+        ]
+      },
+      {
+        "mark_id": 17,
+        "label": "Apply",
+        "bbox": [
+          437,
+          449,
+          587,
+          497
+        ]
+      },
+      {
+        "mark_id": 18,
+        "label": "Help",
+        "bbox": [
+          611,
+          449,
+          761,
+          497
+        ]
+      },
+      {
+        "mark_id": 19,
+        "label": "Close",
+        "bbox": [
+          785,
+          449,
+          935,
+          497
+        ]
+      },
+      {
+        "mark_id": 20,
+        "label": "Download",
+        "bbox": [
+          89,
+          527,
+          239,
+          575
+        ]
+      },
+      {
+        "mark_id": 21,
+        "label": "Preview",
+        "bbox": [
+          263,
+          527,
+          413,
+          575
+        ]
+      },
+      {
+        "mark_id": 22,
+        "label": "Back",
+        "bbox": [
+          437,
+          527,
+          587,
+          575
+        ]
+      },
+      {
+        "mark_id": 23,
+        "label": "Next",
+        "bbox": [
+          611,
+          527,
+          761,
+          575
+        ]
+      },
+      {
+        "mark_id": 24,
+        "label": "Accept",
+        "bbox": [
+          785,
+          527,
+          935,
+          575
+        ]
+      },
+      {
+        "mark_id": 25,
+        "label": "Reject",
+        "bbox": [
+          89,
+          605,
+          239,
+          653
+        ]
+      },
+      {
+        "mark_id": 26,
+        "label": "Edit",
+        "bbox": [
+          263,
+          605,
+          413,
+          653
+        ]
+      },
+      {
+        "mark_id": 27,
+        "label": "Copy",
+        "bbox": [
+          437,
+          605,
+          587,
+          653
+        ]
+      },
+      {
+        "mark_id": 28,
+        "label": "Archive",
+        "bbox": [
+          611,
+          605,
+          761,
+          653
+        ]
+      },
+      {
+        "mark_id": 29,
+        "label": "Finish",
+        "bbox": [
+          785,
+          605,
+          935,
+          653
+        ]
+      }
+    ],
+    "condition": "semantic",
+    "blur_radius": 0
+  },
+  {
+    "name": "semantic_05",
+    "image": "data/formal/semantic_05.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 17,
+    "target_bbox": [
+      437,
+      449,
+      587,
+      497
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Open",
+        "bbox": [
+          89,
+          215,
+          239,
+          263
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit Form",
+        "bbox": [
+          263,
+          215,
+          413,
+          263
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Save",
+        "bbox": [
+          437,
+          215,
+          587,
+          263
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Send",
+        "bbox": [
+          611,
+          215,
+          761,
+          263
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          785,
+          215,
+          935,
+          263
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Upload",
+        "bbox": [
+          89,
+          293,
+          239,
+          341
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          263,
+          293,
+          413,
+          341
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Confirm",
+        "bbox": [
+          437,
+          293,
+          587,
+          341
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Resubmit",
+        "bbox": [
+          611,
+          293,
+          761,
+          341
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Settings",
+        "bbox": [
+          785,
+          293,
+          935,
+          341
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Search",
+        "bbox": [
+          89,
+          371,
+          239,
+          419
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Submit Now",
+        "bbox": [
+          263,
+          371,
+          413,
+          419
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Delete",
+        "bbox": [
+          437,
+          371,
+          587,
+          419
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Share",
+        "bbox": [
+          611,
+          371,
+          761,
+          419
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Refresh",
+        "bbox": [
+          785,
+          371,
+          935,
+          419
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Sign In",
+        "bbox": [
+          89,
+          449,
+          239,
+          497
+        ]
+      },
+      {
+        "mark_id": 16,
+        "label": "Apply",
+        "bbox": [
+          263,
+          449,
+          413,
+          497
+        ]
+      },
+      {
+        "mark_id": 17,
+        "label": "Submit",
+        "bbox": [
+          437,
+          449,
+          587,
+          497
+        ]
+      },
+      {
+        "mark_id": 18,
+        "label": "Help",
+        "bbox": [
+          611,
+          449,
+          761,
+          497
+        ]
+      },
+      {
+        "mark_id": 19,
+        "label": "Close",
+        "bbox": [
+          785,
+          449,
+          935,
+          497
+        ]
+      },
+      {
+        "mark_id": 20,
+        "label": "Download",
+        "bbox": [
+          89,
+          527,
+          239,
+          575
+        ]
+      },
+      {
+        "mark_id": 21,
+        "label": "Preview",
+        "bbox": [
+          263,
+          527,
+          413,
+          575
+        ]
+      },
+      {
+        "mark_id": 22,
+        "label": "Back",
+        "bbox": [
+          437,
+          527,
+          587,
+          575
+        ]
+      },
+      {
+        "mark_id": 23,
+        "label": "Next",
+        "bbox": [
+          611,
+          527,
+          761,
+          575
+        ]
+      },
+      {
+        "mark_id": 24,
+        "label": "Accept",
+        "bbox": [
+          785,
+          527,
+          935,
+          575
+        ]
+      },
+      {
+        "mark_id": 25,
+        "label": "Reject",
+        "bbox": [
+          89,
+          605,
+          239,
+          653
+        ]
+      },
+      {
+        "mark_id": 26,
+        "label": "Edit",
+        "bbox": [
+          263,
+          605,
+          413,
+          653
+        ]
+      },
+      {
+        "mark_id": 27,
+        "label": "Copy",
+        "bbox": [
+          437,
+          605,
+          587,
+          653
+        ]
+      },
+      {
+        "mark_id": 28,
+        "label": "Archive",
+        "bbox": [
+          611,
+          605,
+          761,
+          653
+        ]
+      },
+      {
+        "mark_id": 29,
+        "label": "Finish",
+        "bbox": [
+          785,
+          605,
+          935,
+          653
+        ]
+      }
+    ],
+    "condition": "semantic",
+    "blur_radius": 0
+  },
+  {
+    "name": "semantic_06",
+    "image": "data/formal/semantic_06.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 20,
+    "target_bbox": [
+      89,
+      527,
+      239,
+      575
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Open",
+        "bbox": [
+          89,
+          215,
+          239,
+          263
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit Form",
+        "bbox": [
+          263,
+          215,
+          413,
+          263
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Save",
+        "bbox": [
+          437,
+          215,
+          587,
+          263
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Send",
+        "bbox": [
+          611,
+          215,
+          761,
+          263
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          785,
+          215,
+          935,
+          263
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Upload",
+        "bbox": [
+          89,
+          293,
+          239,
+          341
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          263,
+          293,
+          413,
+          341
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Confirm",
+        "bbox": [
+          437,
+          293,
+          587,
+          341
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Resubmit",
+        "bbox": [
+          611,
+          293,
+          761,
+          341
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Settings",
+        "bbox": [
+          785,
+          293,
+          935,
+          341
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Search",
+        "bbox": [
+          89,
+          371,
+          239,
+          419
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Submit Now",
+        "bbox": [
+          263,
+          371,
+          413,
+          419
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Delete",
+        "bbox": [
+          437,
+          371,
+          587,
+          419
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Share",
+        "bbox": [
+          611,
+          371,
+          761,
+          419
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Refresh",
+        "bbox": [
+          785,
+          371,
+          935,
+          419
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Sign In",
+        "bbox": [
+          89,
+          449,
+          239,
+          497
+        ]
+      },
+      {
+        "mark_id": 16,
+        "label": "Apply",
+        "bbox": [
+          263,
+          449,
+          413,
+          497
+        ]
+      },
+      {
+        "mark_id": 17,
+        "label": "Help",
+        "bbox": [
+          437,
+          449,
+          587,
+          497
+        ]
+      },
+      {
+        "mark_id": 18,
+        "label": "Close",
+        "bbox": [
+          611,
+          449,
+          761,
+          497
+        ]
+      },
+      {
+        "mark_id": 19,
+        "label": "Download",
+        "bbox": [
+          785,
+          449,
+          935,
+          497
+        ]
+      },
+      {
+        "mark_id": 20,
+        "label": "Submit",
+        "bbox": [
+          89,
+          527,
+          239,
+          575
+        ]
+      },
+      {
+        "mark_id": 21,
+        "label": "Preview",
+        "bbox": [
+          263,
+          527,
+          413,
+          575
+        ]
+      },
+      {
+        "mark_id": 22,
+        "label": "Back",
+        "bbox": [
+          437,
+          527,
+          587,
+          575
+        ]
+      },
+      {
+        "mark_id": 23,
+        "label": "Next",
+        "bbox": [
+          611,
+          527,
+          761,
+          575
+        ]
+      },
+      {
+        "mark_id": 24,
+        "label": "Accept",
+        "bbox": [
+          785,
+          527,
+          935,
+          575
+        ]
+      },
+      {
+        "mark_id": 25,
+        "label": "Reject",
+        "bbox": [
+          89,
+          605,
+          239,
+          653
+        ]
+      },
+      {
+        "mark_id": 26,
+        "label": "Edit",
+        "bbox": [
+          263,
+          605,
+          413,
+          653
+        ]
+      },
+      {
+        "mark_id": 27,
+        "label": "Copy",
+        "bbox": [
+          437,
+          605,
+          587,
+          653
+        ]
+      },
+      {
+        "mark_id": 28,
+        "label": "Archive",
+        "bbox": [
+          611,
+          605,
+          761,
+          653
+        ]
+      },
+      {
+        "mark_id": 29,
+        "label": "Finish",
+        "bbox": [
+          785,
+          605,
+          935,
+          653
+        ]
+      }
+    ],
+    "condition": "semantic",
+    "blur_radius": 0
+  },
+  {
+    "name": "semantic_07",
+    "image": "data/formal/semantic_07.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 25,
+    "target_bbox": [
+      89,
+      605,
+      239,
+      653
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Open",
+        "bbox": [
+          89,
+          215,
+          239,
+          263
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit Form",
+        "bbox": [
+          263,
+          215,
+          413,
+          263
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Save",
+        "bbox": [
+          437,
+          215,
+          587,
+          263
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Send",
+        "bbox": [
+          611,
+          215,
+          761,
+          263
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          785,
+          215,
+          935,
+          263
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Upload",
+        "bbox": [
+          89,
+          293,
+          239,
+          341
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          263,
+          293,
+          413,
+          341
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Confirm",
+        "bbox": [
+          437,
+          293,
+          587,
+          341
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Resubmit",
+        "bbox": [
+          611,
+          293,
+          761,
+          341
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Settings",
+        "bbox": [
+          785,
+          293,
+          935,
+          341
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Search",
+        "bbox": [
+          89,
+          371,
+          239,
+          419
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Submit Now",
+        "bbox": [
+          263,
+          371,
+          413,
+          419
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Delete",
+        "bbox": [
+          437,
+          371,
+          587,
+          419
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Share",
+        "bbox": [
+          611,
+          371,
+          761,
+          419
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Refresh",
+        "bbox": [
+          785,
+          371,
+          935,
+          419
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Sign In",
+        "bbox": [
+          89,
+          449,
+          239,
+          497
+        ]
+      },
+      {
+        "mark_id": 16,
+        "label": "Apply",
+        "bbox": [
+          263,
+          449,
+          413,
+          497
+        ]
+      },
+      {
+        "mark_id": 17,
+        "label": "Help",
+        "bbox": [
+          437,
+          449,
+          587,
+          497
+        ]
+      },
+      {
+        "mark_id": 18,
+        "label": "Close",
+        "bbox": [
+          611,
+          449,
+          761,
+          497
+        ]
+      },
+      {
+        "mark_id": 19,
+        "label": "Download",
+        "bbox": [
+          785,
+          449,
+          935,
+          497
+        ]
+      },
+      {
+        "mark_id": 20,
+        "label": "Preview",
+        "bbox": [
+          89,
+          527,
+          239,
+          575
+        ]
+      },
+      {
+        "mark_id": 21,
+        "label": "Back",
+        "bbox": [
+          263,
+          527,
+          413,
+          575
+        ]
+      },
+      {
+        "mark_id": 22,
+        "label": "Next",
+        "bbox": [
+          437,
+          527,
+          587,
+          575
+        ]
+      },
+      {
+        "mark_id": 23,
+        "label": "Accept",
+        "bbox": [
+          611,
+          527,
+          761,
+          575
+        ]
+      },
+      {
+        "mark_id": 24,
+        "label": "Reject",
+        "bbox": [
+          785,
+          527,
+          935,
+          575
+        ]
+      },
+      {
+        "mark_id": 25,
+        "label": "Submit",
+        "bbox": [
+          89,
+          605,
+          239,
+          653
+        ]
+      },
+      {
+        "mark_id": 26,
+        "label": "Edit",
+        "bbox": [
+          263,
+          605,
+          413,
+          653
+        ]
+      },
+      {
+        "mark_id": 27,
+        "label": "Copy",
+        "bbox": [
+          437,
+          605,
+          587,
+          653
+        ]
+      },
+      {
+        "mark_id": 28,
+        "label": "Archive",
+        "bbox": [
+          611,
+          605,
+          761,
+          653
+        ]
+      },
+      {
+        "mark_id": 29,
+        "label": "Finish",
+        "bbox": [
+          785,
+          605,
+          935,
+          653
+        ]
+      }
+    ],
+    "condition": "semantic",
+    "blur_radius": 0
+  }
+]
