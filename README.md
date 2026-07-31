@@ -23,14 +23,33 @@ target elements.
 | Semantic distractors | 8 | 62.5% | 62.5% |
 | Overall | 24 | 75.0% | 87.5% |
 
-Under blur, mark accuracy falls to 25.0%, while coordinate accuracy remains
-100.0%. The official Magma UI demo prioritizes a valid mark over the coordinate,
-so an incorrect mark can override a correct coordinate. MCCC corrected all three
-such conflicts in the formal blur set.
+In the original blur group, mark accuracy is 25.0%, while coordinate accuracy
+is 100.0%. The official Magma UI demo prioritizes a valid mark over the
+coordinate, so an incorrect mark can override a correct coordinate. MCCC
+corrected all three such conflicts in that exploratory formal set.
 
 MCCC does not fix semantic-distractor failures because the mark and coordinate
 can agree on the same wrong element. This is an explicit limitation rather than
 an error hidden by the evaluation.
+
+## Paired blur supplement
+
+The original clean and blur groups used different target positions. A
+supplementary paired experiment therefore blurred each of the eight clean
+control images without changing its layout, target, candidate boxes, or mark
+IDs. Only blur changes within each pair.
+
+| Same eight layouts | Mark | Coordinate | Official rule | MCCC |
+|---|---:|---:|---:|---:|
+| Clean originals | 100.0% | 100.0% | 100.0% | 100.0% |
+| Paired blur | 25.0% | 100.0% | 87.5% | 100.0% |
+
+Six pairs changed from a correct mark to an incorrect or omitted mark, while
+all coordinates remained correct. Five missing marks were already handled by
+the official coordinate fallback. One case produced a valid but wrong mark;
+MCCC corrected that conflict. This supplement removes the position confound,
+but it contains only eight pairs and reuses the clean layouts, so it is not an
+independent held-out benchmark.
 
 ## Method
 
@@ -61,11 +80,14 @@ retrain the model, or make an additional model call.
 ```text
 magma_minimal/
 ├── data/formal/                 # 24 generated UI screenshots and ground truth
+├── data/paired_blur/            # 8 blurred counterparts of the clean controls
 ├── figures/                     # Report-ready figures
 ├── results/formal/              # Per-case and summary JSON/CSV
+├── results/paired_blur/         # Paired supplement results
 ├── scripts/
 │   ├── ui_pilot.py              # Shared model loader and synthetic UI generator
 │   ├── formal_experiment.py      # Formal inference and MCCC evaluation
+│   ├── paired_blur_experiment.py # Same-layout clean-versus-blur supplement
 │   ├── make_report_figures.py    # Figure generation without Matplotlib
 │   └── *_pilot.py / *_sweep.py  # Pilot studies and threshold calibration
 ├── requirements-genkai.txt
@@ -118,6 +140,22 @@ results/formal/summary.json
 results/formal/summary.csv
 ```
 
+After the formal results exist, run the paired supplement:
+
+```bash
+python scripts/paired_blur_experiment.py \
+  2>&1 | tee results/paired_blur_run.log
+```
+
+It reuses the saved clean responses, generates eight paired blurred images, runs
+only those eight new inferences, and writes:
+
+```text
+results/paired_blur/results.json
+results/paired_blur/results.csv
+results/paired_blur/summary.json
+```
+
 Generate the report figures locally:
 
 ```bash
@@ -137,8 +175,11 @@ python scripts/make_report_figures.py
 ## Limitations
 
 - The evaluation uses synthetic UI screens rather than a public benchmark.
-- It contains only 24 cases, so the percentages should be treated as a
-  controlled case study rather than a general benchmark claim.
+- The formal set contains only 24 cases. The paired supplement contains eight
+  transformed versions of existing clean layouts. Both should be treated as
+  controlled case studies rather than general benchmark claims.
+- The paired supplement removes the target-position confound but is not a fully
+  independent held-out set.
 - MCCC assumes reliable candidate boxes, such as boxes produced by OmniParser or
   a DOM-based detector.
 - MCCC can detect mark-coordinate disagreement but cannot detect cases in which

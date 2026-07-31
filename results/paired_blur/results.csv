@@ -1,0 +1,9 @@
+case,paired_clean_case,condition,blur_radius,target_mark,response,inference_seconds,clean_mark_correct,clean_coordinate_correct,clean_baseline_success,clean_improved_success,predicted_mark,coordinate_x,coordinate_y,coordinate_mark,mark_coordinate_conflict,baseline_selection,improved_selection,mark_correct,coordinate_correct,baseline_success,improved_success,corrected_by_mccc
+paired_blur_00,control_00,paired_blur,2,1,"Coordinate: (0.40, 0.43). Mark: 1",14.988,True,True,True,True,1,0.4,0.43,1,False,1,1,True,True,True,True,False
+paired_blur_01,control_01,paired_blur,3,3,"Coordinate: (0.79, 0.43)",1.514,True,True,True,True,,0.79,0.43,3,False,3,3,False,True,True,True,False
+paired_blur_02,control_02,paired_blur,2,5,"Coordinate: (0.40, 0.52). Mark: 9",1.719,True,True,True,True,9,0.4,0.52,5,True,9,5,False,True,False,True,True
+paired_blur_03,control_03,paired_blur,3,7,"Coordinate: (0.79, 0.53)",1.514,True,True,True,True,,0.79,0.53,7,False,7,7,False,True,True,True,False
+paired_blur_04,control_04,paired_blur,2,9,"Coordinate: (0.40, 0.60). Mark: 9",1.719,True,True,True,True,9,0.4,0.6,9,False,9,9,True,True,True,True,False
+paired_blur_05,control_05,paired_blur,3,11,"Coordinate: (0.79, 0.61)",1.515,True,True,True,True,,0.79,0.61,11,False,11,11,False,True,True,True,False
+paired_blur_06,control_06,paired_blur,2,13,"Coordinate: (0.40, 0.69)",1.514,True,True,True,True,,0.4,0.69,13,False,13,13,False,True,True,True,False
+paired_blur_07,control_07,paired_blur,3,15,"Coordinate: (0.79, 0.69)",1.515,True,True,True,True,,0.79,0.69,15,False,15,15,False,True,True,True,False

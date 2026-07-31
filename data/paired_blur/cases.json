@@ -1,0 +1,1418 @@
+[
+  {
+    "name": "paired_blur_00",
+    "image": "data/paired_blur/paired_blur_00.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 1,
+    "target_bbox": [
+      336,
+      315,
+      486,
+      349
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Submit",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Settings",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Upload",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Help",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "paired_blur",
+    "blur_radius": 2,
+    "paired_clean_case": "control_00"
+  },
+  {
+    "name": "paired_blur_01",
+    "image": "data/paired_blur/paired_blur_01.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 3,
+    "target_bbox": [
+      740,
+      315,
+      890,
+      349
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Submit",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Cancel",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Help",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "paired_blur",
+    "blur_radius": 3,
+    "paired_clean_case": "control_01"
+  },
+  {
+    "name": "paired_blur_02",
+    "image": "data/paired_blur/paired_blur_02.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 5,
+    "target_bbox": [
+      336,
+      383,
+      486,
+      417
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Submit",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Continue",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Back",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "paired_blur",
+    "blur_radius": 2,
+    "paired_clean_case": "control_02"
+  },
+  {
+    "name": "paired_blur_03",
+    "image": "data/paired_blur/paired_blur_03.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 7,
+    "target_bbox": [
+      740,
+      383,
+      890,
+      417
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Submit",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Save",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Preview",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "paired_blur",
+    "blur_radius": 3,
+    "paired_clean_case": "control_03"
+  },
+  {
+    "name": "paired_blur_04",
+    "image": "data/paired_blur/paired_blur_04.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 9,
+    "target_bbox": [
+      336,
+      451,
+      486,
+      485
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Submit",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Share",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Finish",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "paired_blur",
+    "blur_radius": 2,
+    "paired_clean_case": "control_04"
+  },
+  {
+    "name": "paired_blur_05",
+    "image": "data/paired_blur/paired_blur_05.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 11,
+    "target_bbox": [
+      740,
+      451,
+      890,
+      485
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Share",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Finish",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Submit",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Download",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Open",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "paired_blur",
+    "blur_radius": 3,
+    "paired_clean_case": "control_05"
+  },
+  {
+    "name": "paired_blur_06",
+    "image": "data/paired_blur/paired_blur_06.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 13,
+    "target_bbox": [
+      336,
+      519,
+      486,
+      553
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Share",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Finish",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Download",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Open",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Submit",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Close",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Edit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "paired_blur",
+    "blur_radius": 2,
+    "paired_clean_case": "control_06"
+  },
+  {
+    "name": "paired_blur_07",
+    "image": "data/paired_blur/paired_blur_07.png",
+    "instruction": "press the button labeled exactly 'Submit'",
+    "target_mark": 15,
+    "target_bbox": [
+      740,
+      519,
+      890,
+      553
+    ],
+    "candidates": [
+      {
+        "mark_id": 0,
+        "label": "Search",
+        "bbox": [
+          134,
+          315,
+          284,
+          349
+        ]
+      },
+      {
+        "mark_id": 1,
+        "label": "Settings",
+        "bbox": [
+          336,
+          315,
+          486,
+          349
+        ]
+      },
+      {
+        "mark_id": 2,
+        "label": "Upload",
+        "bbox": [
+          538,
+          315,
+          688,
+          349
+        ]
+      },
+      {
+        "mark_id": 3,
+        "label": "Cancel",
+        "bbox": [
+          740,
+          315,
+          890,
+          349
+        ]
+      },
+      {
+        "mark_id": 4,
+        "label": "Help",
+        "bbox": [
+          134,
+          383,
+          284,
+          417
+        ]
+      },
+      {
+        "mark_id": 5,
+        "label": "Continue",
+        "bbox": [
+          336,
+          383,
+          486,
+          417
+        ]
+      },
+      {
+        "mark_id": 6,
+        "label": "Back",
+        "bbox": [
+          538,
+          383,
+          688,
+          417
+        ]
+      },
+      {
+        "mark_id": 7,
+        "label": "Save",
+        "bbox": [
+          740,
+          383,
+          890,
+          417
+        ]
+      },
+      {
+        "mark_id": 8,
+        "label": "Preview",
+        "bbox": [
+          134,
+          451,
+          284,
+          485
+        ]
+      },
+      {
+        "mark_id": 9,
+        "label": "Share",
+        "bbox": [
+          336,
+          451,
+          486,
+          485
+        ]
+      },
+      {
+        "mark_id": 10,
+        "label": "Finish",
+        "bbox": [
+          538,
+          451,
+          688,
+          485
+        ]
+      },
+      {
+        "mark_id": 11,
+        "label": "Download",
+        "bbox": [
+          740,
+          451,
+          890,
+          485
+        ]
+      },
+      {
+        "mark_id": 12,
+        "label": "Open",
+        "bbox": [
+          134,
+          519,
+          284,
+          553
+        ]
+      },
+      {
+        "mark_id": 13,
+        "label": "Close",
+        "bbox": [
+          336,
+          519,
+          486,
+          553
+        ]
+      },
+      {
+        "mark_id": 14,
+        "label": "Edit",
+        "bbox": [
+          538,
+          519,
+          688,
+          553
+        ]
+      },
+      {
+        "mark_id": 15,
+        "label": "Submit",
+        "bbox": [
+          740,
+          519,
+          890,
+          553
+        ]
+      }
+    ],
+    "condition": "paired_blur",
+    "blur_radius": 3,
+    "paired_clean_case": "control_07"
+  }
+]

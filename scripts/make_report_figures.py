@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS_DIR = ROOT / "results" / "formal"
 DATA_DIR = ROOT / "data" / "formal"
+PAIRED_RESULTS_DIR = ROOT / "results" / "paired_blur"
 FIGURES_DIR = ROOT / "figures"
 
 COLORS = {
@@ -207,6 +208,64 @@ def make_performance_figure(summary: list[dict]) -> None:
     image.save(FIGURES_DIR / "performance_summary.png")
 
 
+def make_paired_blur_figure(summary: dict) -> None:
+    clean = summary["clean"]
+    paired_blur = summary["paired_blur"]
+
+    image = Image.new("RGB", (1900, 820), COLORS["panel"])
+    draw = ImageDraw.Draw(image)
+    draw.text(
+        (60, 34),
+        "Paired Blur Supplement: Same Layout, Target, and Mark IDs",
+        font=font(38, bold=True),
+        fill=COLORS["ink"],
+    )
+    draw.text(
+        (60, 84),
+        "Eight clean controls and their Gaussian-blurred counterparts; only blur changes within each pair.",
+        font=font(21),
+        fill=COLORS["muted"],
+    )
+
+    draw_bar_chart(
+        image,
+        (45, 135, 940, 770),
+        "Raw grounding outputs",
+        ["Clean", "Paired blur"],
+        [
+            (
+                "Mark accuracy",
+                [clean["mark_accuracy"], paired_blur["mark_accuracy"]],
+                COLORS["mark"],
+            ),
+            (
+                "Coordinate accuracy",
+                [clean["coordinate_accuracy"], paired_blur["coordinate_accuracy"]],
+                COLORS["coordinate"],
+            ),
+        ],
+    )
+    draw_bar_chart(
+        image,
+        (965, 135, 1855, 770),
+        "Action success",
+        ["Clean", "Paired blur"],
+        [
+            (
+                "Official priority rule",
+                [clean["baseline_accuracy"], paired_blur["baseline_accuracy"]],
+                COLORS["baseline"],
+            ),
+            (
+                "MCCC",
+                [clean["mccc_accuracy"], paired_blur["mccc_accuracy"]],
+                COLORS["mccc"],
+            ),
+        ],
+    )
+    image.save(FIGURES_DIR / "paired_blur_summary.png")
+
+
 def load_cases() -> dict[str, dict]:
     cases = json.loads((DATA_DIR / "cases.json").read_text(encoding="utf-8"))
     return {item["name"]: item for item in cases}
@@ -326,11 +385,16 @@ def make_qualitative_figure(cases: dict[str, dict], results: dict[str, dict]) ->
 def main() -> None:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     summary = json.loads((RESULTS_DIR / "summary.json").read_text(encoding="utf-8"))
+    paired_summary = json.loads(
+        (PAIRED_RESULTS_DIR / "summary.json").read_text(encoding="utf-8")
+    )
     cases = load_cases()
     results = load_results()
     make_performance_figure(summary)
+    make_paired_blur_figure(paired_summary)
     make_qualitative_figure(cases, results)
     print(FIGURES_DIR / "performance_summary.png")
+    print(FIGURES_DIR / "paired_blur_summary.png")
     print(FIGURES_DIR / "qualitative_examples.png")
 
 

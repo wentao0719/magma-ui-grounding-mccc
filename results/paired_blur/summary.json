@@ -1,0 +1,27 @@
+{
+  "design": "Eight paired comparisons; each blurred image differs from its saved clean control only by Gaussian blur.",
+  "n_pairs": 8,
+  "clean": {
+    "n": 8,
+    "mark_accuracy": 1.0,
+    "coordinate_accuracy": 1.0,
+    "baseline_accuracy": 1.0,
+    "mccc_accuracy": 1.0
+  },
+  "paired_blur": {
+    "n": 8,
+    "mark_accuracy": 0.25,
+    "coordinate_accuracy": 1.0,
+    "baseline_accuracy": 0.875,
+    "mccc_accuracy": 1.0
+  },
+  "paired_transitions": {
+    "baseline_clean_success_to_blur_failure": 1,
+    "baseline_clean_failure_to_blur_success": 0,
+    "mccc_clean_success_to_blur_failure": 0,
+    "mccc_clean_failure_to_blur_success": 0
+  },
+  "blur_conflicts": 1,
+  "blur_cases_corrected_by_mccc": 1,
+  "mean_blur_inference_seconds": 3.24975
+}
